@@ -1,0 +1,18 @@
+{
+  "name": "iattende-plus-mvp",
+  "version": "1.0.0",
+  "description": "IAttende Plus - MVP webhook bot Node.js that uses OpenAI to reply to messages (ready for Replit)",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.4.0",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5"
+  }
+}
